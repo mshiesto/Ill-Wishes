@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ill Wishes Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f0f4;--ink:#22101f;--plum:#3b1238;--plum2:#260a24;--gold:#c9a24a;--goldl:#e6cc86;--panel:#fff;--line:#e3d4de;--muted:#6a5363}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+header{background:var(--plum2);color:#f3e9ef;padding:14px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap}
+.mark{font:400 36px/1 "Great Vibes",cursive;color:var(--goldl);text-decoration:none}
+nav{display:flex;gap:6px 22px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;opacity:.85;padding:6px 0}nav a:hover,nav a[aria-current]{opacity:1;color:var(--goldl)}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1}
+footer{background:var(--plum2);color:#d9c3d2;font-size:14px;text-align:center}
+footer .mark{font-size:32px;display:block;margin-bottom:6px}
+footer a{color:var(--goldl)}
+mark{background:#ffe9a8;color:#3a2600;padding:0 4px;border-radius:3px}
+</style>
+<style>
+.hero{background:radial-gradient(120% 90% at 20% 10%,#5a1d55 0%,var(--plum) 45%,var(--plum2) 100%);color:#f6edf3;text-align:center}
+.hero h1{font-size:clamp(38px,6vw,68px);margin:0 0 10px;text-wrap:balance}
+.hero .script{font:400 clamp(28px,3.6vw,42px)/1.1 "Great Vibes",cursive;color:var(--goldl);margin:0 0 14px}
+.hero p.l{max-width:56ch;margin:0 auto;font-size:18px;color:#efe2ea}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -18px #3b123880}
+.card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#2a0f2b}
+.card div{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.card h2{font-size:24px;margin:0 0 4px}
+.card .pr{font-weight:600;margin:0 0 8px}
+.card p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.card .go{margin-top:auto;font-weight:600;color:var(--plum)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;text-align:center}
+.why b{display:block;font:400 24px/1.2 "DM Serif Display",serif;margin-bottom:4px}
+.why p{margin:0;color:var(--muted)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid,.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="mark" href="index.html">Ill Wishes</a>
+ <nav aria-label="Main"><a href="index.html" aria-current="page">Shop</a><a href="roses.html">Dead Roses</a><a href="bundle.html">Ill Wish Bundle</a><a href="dumber.html">Dumber Than… Box</a><a href="sweets.html">Sweets for the Sweet</a></nav>
+</div></header>
+<main>
+<section class="hero band"><div class="wrap">
+ <h1>Gifts for people who deserve them less</h1>
+ <p class="script">Just for you</p>
+ <p class="l">Handmade gag gifts that look sweet on the outside. Sent anonymously, so the only thing they get to keep is the mystery.</p>
+</div></section>
+<section class="band"><div class="wrap">
+ <div class="grid"><a class="card" href="roses.html"><img src="roses.jpg" alt="Six dried dead roses tied with black ribbon on a white Just for you box" loading="lazy"><div><h2>Six Dead Roses</h2><p class="pr">$32.99</p><p>Real red roses, dried until they’ve lost all hope, with a poem that ends badly.</p><span class="go">View gift →</span></div></a><a class="card" href="bundle.html"><img src="bundle.jpg" alt="Bundle of dried herbs tied with red string on a black Just for you box" loading="lazy"><div><h2>The Ill Wish Bundle</h2><p class="pr">$22.99</p><p>Dried herbs bound in red string, the old Highland way. They’ll know what it means.</p><span class="go">View gift →</span></div></a><a class="card" href="dumber.html"><img src="dumber-than-box.jpg" alt="Two Just for you gift boxes, one holding rocks and one holding dirt" loading="lazy"><div><h2>The Dumber Than… Box</h2><p class="pr">$14.99</p><p>Looks like jewelry. Opens to a box of rocks or a box of dirt.</p><span class="go">View gift →</span></div></a><a class="card" href="sweets.html"><img src="sweets.jpg" alt="Heart-shaped Sweets for the Sweet boxes in black, red and pink, one open and full of garbage" loading="lazy"><div><h2>Sweets for the Sweet</h2><p class="pr">From $21.99</p><p>A heart-shaped box that looks like chocolates. It’s garbage.</p><span class="go">View gift →</span></div></a></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap why">
+ <div><b>Handmade</b><p>Every gift is made by hand in South Carolina, so no two are alike.</p></div>
+ <div><b>No name on the box</b><p>Your name never appears on the package or the card.</p></div>
+ <div><b>All in good fun</b><p>Novelty gag gifts only. Not for consumption.</p></div>
+</div></section>
+</main>
+<footer class="band"><span class="mark">Ill Wishes</span>Handmade with a wicked sense of humor. Novelty items only. Not for consumption.<br>© 2 Twisted Sisters LLC · South Carolina · <a href="terms.html">Terms &amp; Conditions</a></footer>
+</body>
+</html>

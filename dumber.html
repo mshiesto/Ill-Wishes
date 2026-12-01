@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dumber Than… Box</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f6f0f4,#1a0a1b);--ink:light-dark(#22101f,#f3e9ef);
+ --plum:#3b1238;--plum2:#260a24;--gold:#c9a24a;--goldl:#e6cc86;
+ --panel:light-dark(#ffffff,#2a1529);--line:light-dark(#e3d4de,#47273f);--muted:light-dark(#6a5363,#c4aebd)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+header{background:var(--plum2);color:#f3e9ef;padding:14px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mark{font:400 36px/1 "Great Vibes",cursive;color:var(--goldl);text-decoration:none}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;opacity:.85}nav a:hover,nav a[aria-current]{opacity:1;color:var(--goldl)}
+.hero{background:radial-gradient(120% 90% at 20% 10%,#5a1d55 0%,var(--plum) 45%,var(--plum2) 100%);color:#f6edf3}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.photo{margin:0;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -20px #000c,0 0 0 1px #c9a24a55;background:#2a0f2b}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:2456/1837;object-fit:cover}
+.crumb{font-size:14px;color:#d9c3d2;margin:0 0 10px}
+h1{font:600 clamp(34px,4.6vw,52px)/1.05 Jost,sans-serif;margin:0 0 6px;text-wrap:balance}
+.script{font:400 clamp(28px,3.4vw,40px)/1.1 "Great Vibes",cursive;color:var(--goldl);margin:0 0 18px}
+.lede{font-size:17px;margin:0 0 22px;max-width:52ch;color:#efe2ea}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend{font-weight:600;margin-bottom:10px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt input{position:absolute;opacity:0}
+.opt span{display:block;min-height:64px;padding:12px 14px;border-radius:10px;border:1.5px solid #ffffff40;background:#ffffff0d;cursor:pointer}
+.opt b{display:block;font-weight:600}
+.opt small{font-size:14px;color:#d9c3d2}
+.opt input:checked+span{border-color:var(--goldl);background:#c9a24a22}
+label.f{display:block;font-weight:600;margin:0 0 6px}
+textarea{width:100%;font:16px/1.5 Jost,sans-serif;padding:10px 12px;border-radius:10px;border:1.5px solid #ffffff40;background:#ffffff12;color:#fff;resize:vertical;min-height:72px}
+.count{font-size:13px;color:#d9c3d2;text-align:right;margin:4px 0 16px}
+.price{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+.price b{font-size:26px;white-space:nowrap}.price span{font-size:14px;color:#d9c3d2}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:0;border-radius:999px;background:linear-gradient(#e6cc86,#c9a24a);color:#2a0f24;font:600 17px Jost,sans-serif;cursor:pointer;width:100%}
+.toast{min-height:24px;margin:10px 0 0;font-size:15px;color:var(--goldl)}
+.anon{font-size:14px;color:#e3d2dd;margin-top:14px}
+h2{font:600 clamp(26px,3vw,34px)/1.1 Jost,sans-serif;margin:0 0 20px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.steps .n{font:400 34px/1 "Great Vibes",cursive;color:var(--gold)}
+.steps b{display:block;margin:6px 0 4px;font-size:17px}
+.steps p{margin:0;color:var(--muted)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px}
+dt{font-weight:600}dd{margin:0;color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px}
+details p{margin:8px 0 0;color:var(--muted)}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:22px;font-size:15px;color:var(--muted)}
+footer{background:var(--plum2);color:#d9c3d2;font-size:14px;text-align:center}
+footer .mark{font-size:32px;display:block;margin-bottom:6px}
+@media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="mark" href="index.html">Ill Wishes</a>
+ <nav aria-label="Main"><a href="index.html">Shop</a><a href="roses.html">Dead Roses</a><a href="bundle.html">Ill Wish Bundle</a><a href="dumber.html" aria-current="page">Dumber Than… Box</a><a href="sweets.html">Sweets for the Sweet</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
+</div></header>
+<main id="top">
+<section class="hero band"><div class="wrap">
+ <figure class="photo"><img src="dumber-than-box.jpg" alt="Two open gift boxes stamped 'Just for you' in gold script on purple velvet, one holding rocks and one holding dirt, each under a card reading 'Someone thinks you're dumber than…'"></figure>
+ <div>
+  <p class="crumb">Shop / Gag gifts</p>
+  <h1>The Dumber Than… Box</h1>
+  <p class="script">Just for you</p>
+  <p class="lede">It arrives looking like jewelry. They lift the lid, read the card, <em>"Someone thinks you're dumber than…"</em>, and find a neat little bed of rocks or dirt. No name on the box or card. Just the question of who.</p>
+  <form id="buy">
+   <fieldset>
+    <legend>Choose the filling</legend>
+    <div class="opts">
+     <label class="opt"><input type="radio" name="fill" value="Box of Rocks" checked><span><b>Box of Rocks</b><small>Smooth river stones</small></span></label>
+     <label class="opt"><input type="radio" name="fill" value="Box of Dirt"><span><b>Box of Dirt</b><small>Fine, dry soil</small></span></label>
+    </div>
+   </fieldset>
+   <label class="f" for="msg">Unsigned note (optional)</label>
+   <textarea id="msg" maxlength="140" placeholder="Add a line for the card. We'll never sign it."></textarea>
+   <div class="count"><span id="cnt">0</span>/140</div>
+   <div class="price"><b>$14.99</b><span>+ shipping &amp; handling, calculated at checkout</span></div>
+   <button class="btn" type="submit">Add to cart</button>
+   <p class="toast" id="toast" role="status"></p>
+  </form>
+  <p class="anon">Ships anonymously in plain packaging.</p>
+ </div>
+</div></section>
+<section class="band" id="how"><div class="wrap">
+ <h2>How it works</h2>
+ <ol class="steps">
+  <li><span class="n">1</span><b>Pick rocks or dirt.</b><p>Both come in the same gold-stamped "Just for you" box.</p></li>
+  <li><span class="n">2</span><b>Tell us who's getting it.</b><p>Enter their name and address at checkout, plus an unsigned note if you like.</p></li>
+  <li><span class="n">3</span><b>We do the rest.</b><p>Your box is made by hand and shipped without your name on the package or card. Then the guessing begins.</p></li>
+ </ol>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap two">
+ <div>
+  <h2>Details</h2>
+  <dl>
+   <dt>Box</dt><dd>Taupe gift box, lid stamped "Just for you" in gold</dd>
+   <dt>Card</dt><dd>"Someone thinks you're dumber than…"</dd>
+   <dt>Fillings</dt><dd>Box of Rocks or Box of Dirt</dd>
+   <dt>Price</dt><dd>$14.99 either way, plus shipping &amp; handling</dd>
+   <dt>Made</dt><dd>By hand, to order</dd>
+   <dt>Shipping</dt><dd>Plain packaging. Your name never appears on the package or card. Shipping &amp; handling added at checkout.</dd>
+  </dl>
+  <p class="note">Novelty item only. Not for eating. Keep away from small children and pets.</p>
+ </div>
+ <div id="faq">
+  <h2>Questions</h2>
+  <details><summary>Will they know it was me?</summary><p>Your name never appears on the package, card or packing slip. See our <a href="terms.html">Terms</a> for the rare cases where we may be legally required to share order information.</p></details>
+  <details><summary>Can I add a message?</summary><p>Yes. Add a note at checkout and we'll include it on an unsigned card.</p></details>
+  <details><summary>Which is meaner, rocks or dirt?</summary><p>Rocks have heft. Dirt has commitment. Choose accordingly.</p></details>
+  <details><summary>Can I send something harmful or offensive?</summary><p>No. We reserve the right to cancel any order that appears intended to harass, threaten, or harm someone.</p></details>
+ </div>
+</div></section>
+</main>
+<footer class="band"><span class="mark">Ill Wishes</span>Handmade with a wicked sense of humor. Novelty items only. Not for consumption.<br>© 2 Twisted Sisters LLC · <a href="terms.html">Terms &amp; Conditions</a></footer>
+<script>
+{
+ const msg=document.getElementById('msg'),cnt=document.getElementById('cnt'),toast=document.getElementById('toast');
+ msg.addEventListener('input',()=>{cnt.textContent=msg.value.length});
+ document.getElementById('buy').addEventListener('submit',e=>{
+  e.preventDefault();
+  const fill=document.querySelector('input[name=fill]:checked').value;
+  toast.textContent=fill+' selected. Checkout connects once the store is live.';
+ });
+}
+</script>
+</body>
+</html>

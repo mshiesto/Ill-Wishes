@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dead Roses · Ill Wishes</title>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1ec;--ink:#1a1216;--soft:#5e4a54;--plum:#3b0a2a;--plum2:#5a1340;--line:#e2d6d9;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--plum);color:#f6f1ec}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px max(5vw,16px);max-width:1240px;margin:0 auto}
+.logo{font:400 38px/1 "Pinyon Script",cursive;text-decoration:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav a{text-decoration:none;padding:10px 0;display:inline-block}
+.crumbs{font-size:14px;color:var(--soft);margin:0 0 18px}
+.product{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.photo{margin:0;border-radius:6px;overflow:hidden;background:var(--plum);box-shadow:0 24px 50px -24px rgba(40,0,25,.55)}
+.photo img{display:block;width:100%;height:auto}
+.photo figcaption{color:#e9d9e2;font-size:13px;padding:10px 14px}
+h1{font:600 clamp(32px,4.4vw,48px)/1.05 Jost,sans-serif;margin:0 0 6px}
+.script{font:400 28px/1.2 "Pinyon Script",cursive;color:var(--plum2);margin:0 0 14px}
+.price{font-size:24px;font-weight:600;margin:0 0 4px}
+.note{font-size:13px;color:var(--soft);margin:0 0 18px}
+.poem{border:1px solid var(--line);background:var(--card);padding:16px 20px;border-radius:4px;margin:0 0 20px;font-style:italic;line-height:1.7}
+.poem b{font-style:normal}
+label{display:block;font-size:14px;font-weight:500;margin:0 0 6px}
+textarea{width:100%;min-height:84px;font:16px Jost,sans-serif;padding:12px;border:1px solid var(--line);border-radius:4px}
+.row{display:flex;gap:12px;margin:16px 0 0;flex-wrap:wrap}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.qty button{width:44px;height:48px;border:0;background:none;font-size:20px;cursor:pointer}
+.qty span{width:32px;text-align:center;font-weight:600}
+.buy{flex:1;min-width:180px;height:50px;border:0;border-radius:4px;background:#121012;color:#f6f1ec;font:600 16px Jost,sans-serif;cursor:pointer}
+.buy:hover{background:var(--plum2)}
+.toast{margin:12px 0 0;font-size:14px;color:var(--plum2);min-height:1.4em}
+.perks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px;font-size:15px}
+.perks li::before{content:"✕";color:var(--plum2);margin-right:10px}
+.inside{background:var(--plum);color:#f6f1ec}
+h2{font:600 clamp(26px,3vw,34px)/1.1 Jost,sans-serif;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.item{border-top:1px solid rgba(246,241,236,.3);padding-top:14px}
+.item h3{margin:0 0 4px;font-size:18px}
+.item p{margin:0;font-size:15px;opacity:.85}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps div{counter-increment:s}
+.steps div::before{content:counter(s);display:block;font:400 44px/1 "Pinyon Script",cursive;color:var(--plum2)}
+.steps h3{margin:0 0 4px;font-size:18px}
+.steps p{margin:0;color:var(--soft);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:500;font-size:17px}
+details p{margin:8px 0 0;color:var(--soft)}
+footer{background:#121012;color:#cdbfc6;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer .logo{color:#f6f1ec;font-size:32px}
+@media(max-width:860px){.product{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid,.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><nav class="nav"><a class="logo" href="index.html">Ill Wishes</a><ul><li><a href="index.html">Shop</a></li><li><a href="roses.html">Dead Roses</a></li><li><a href="bundle.html">Ill Wish Bundle</a></li><li><a href="dumber.html">Dumber Than… Box</a></li><li><a href="sweets.html">Sweets for the Sweet</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li></ul></nav></header>
+<main id="top">
+<section class="band"><div class="wrap">
+<p class="crumbs">Shop / Bouquets / Dead Roses</p>
+<div class="product">
+<figure class="photo"><img src="roses.jpg" alt="Six dried dead red roses tied with black ribbon on a white Just for you box"><figcaption>Each bouquet is dried and wrapped by hand, so no two are quite alike.</figcaption></figure>
+<div>
+<h1>Six Dead Roses</h1>
+<p class="script">Just for you</p>
+<p class="price">$32.99</p>
+<p class="note">Ships anonymously. Your name never appears anywhere on the box.</p>
+<div class="poem">Roses are red<br>Violets are blue<br>Just so you know<br><b>Someone hates you</b></div>
+<label for="msg">Add your own note (optional)</label>
+<textarea id="msg" maxlength="140" placeholder="Leave blank to send the classic poem card only"></textarea>
+<div class="row"><div class="qty"><button type="button" id="minus">−</button><span id="q">1</span><button type="button" id="plus">+</button></div><button type="button" class="buy" id="buy">Send Ill Wishes</button></div>
+<p class="toast" id="toast"></p>
+<ul class="perks"><li>Your name never on the box or card</li><li>Handmade in South Carolina</li><li>Not for eating, not for forgiving</li></ul>
+</div></div></div></section>
+<section class="band inside"><div class="wrap"><h2>What's in the box</h2><div class="grid">
+<div class="item"><h3>Six dead roses</h3><p>Real red roses, dried until they've lost all hope.</p></div>
+<div class="item"><h3>Black ribbon</h3><p>Sheer organza, tied in a bow fit for a funeral.</p></div>
+<div class="item"><h3>The poem card</h3><p>A sweet little verse that ends exactly how you'd want.</p></div>
+<div class="item"><h3>"Just for you" box</h3><p>A crisp white box, hand-stamped so it looks like love.</p></div>
+</div></div></section>
+<section class="band" id="how"><div class="wrap"><h2>How it works</h2><div class="steps">
+<div><h3>Pick your poison</h3><p>Choose the dead roses and add a note if you'd like.</p></div>
+<div><h3>We do the dirty work</h3><p>Your bouquet is wrapped, boxed and stamped by hand.</p></div>
+<div><h3>They're left guessing</h3><p>It arrives with no sender name, just the ill wishes.</p></div>
+</div></div></section>
+<section class="band" id="faq"><div class="wrap"><h2>Questions</h2>
+<details><summary>Will they find out it was me?</summary><p>Your name never appears on the package, card or packing slip. See our <a href="terms.html">Terms</a> for the rare cases where we may be legally required to share order information.</p></details>
+<details><summary>Are the roses really dead?</summary><p>Very. They're real roses, dried by hand, so color and shape vary a little from the photo.</p></details>
+<details><summary>Is this a joke?</summary><p>Yes. It's a gag gift, meant for laughs between friends, family and good-natured enemies.</p></details>
+</div></section>
+</main>
+<footer class="band"><div class="wrap"><span class="logo">Ill Wishes</span><span>© 2 Twisted Sisters LLC · South Carolina · <a href="terms.html">Terms &amp; Conditions</a></span></div></footer>
+<script>
+{
+const q=document.getElementById('q'),toast=document.getElementById('toast');let n=1;
+const set=v=>{n=Math.max(1,Math.min(10,v));q.textContent=n;};
+document.getElementById('minus').addEventListener('click',()=>set(n-1));
+document.getElementById('plus').addEventListener('click',()=>set(n+1));
+document.getElementById('buy').addEventListener('click',()=>{toast.textContent=n+(n>1?' bouquets':' bouquet')+' of dead roses added ($'+(n*32.99).toFixed(2)+'). Preview only.';});
+}
+</script>
+</body>
+</html>

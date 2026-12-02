@@ -32,7 +32,7 @@
 .iw .buy{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}
 .iw .buy label{display:block;font-size:13px;color:#b9aab0;margin-bottom:6px}
 .iw .buy input{width:84px;height:52px;padding:0 12px;background:#1c1420;color:#efe6dd;border:1px solid #4a3650;border-radius:4px;font:inherit}
-.iw .btn{flex:1 1 220px;height:52px;background:#b3262b;color:#fff6f0;border:0;border-radius:4px;font:600 15px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.iw .btn{flex:1 1 220px;height:52px;display:flex;align-items:center;justify-content:center;text-decoration:none;background:#b3262b;color:#fff6f0;border:0;border-radius:4px;font:600 15px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 .iw .note{margin:0;font-size:13px;color:#a8999f}
 .iw .legend{margin-top:88px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:center;padding:56px 48px;background:#1b1220;border:1px solid #33243a;border-radius:6px}
 .iw .card{margin:0;padding:36px 32px;background:#f4efe7;color:#2a2124;border-radius:3px;text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:21px;line-height:1.45}
@@ -65,9 +65,9 @@
      <li>Your name never appears on the package or card</li>
     </ul>
     <div class="buy">
-     <div><label for="qty">Quantity</label><input id="qty" type="number" min="1" value="1"></div>
-     <button class="btn" type="button">Send an Ill Wish</button>
+     <a class="btn" href="https://buy.stripe.com/test_4gM9ATfpc3KqdYR9Fq1ZS01">Send an Ill Wish</a>
     </div>
+    <p class="note">You'll choose quantity, enter the recipient's address and add an optional unsigned note at secure checkout.</p>
     <p class="note">For novelty and decorative use only. Not edible, so please don't let anyone (or any pet) snack on it.</p>
    </div>
   </section>

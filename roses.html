@@ -34,7 +34,7 @@ textarea{width:100%;min-height:84px;font:16px Jost,sans-serif;padding:12px;borde
 .qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:4px;background:var(--card)}
 .qty button{width:44px;height:48px;border:0;background:none;font-size:20px;cursor:pointer}
 .qty span{width:32px;text-align:center;font-weight:600}
-.buy{flex:1;min-width:180px;height:50px;border:0;border-radius:4px;background:#121012;color:#f6f1ec;font:600 16px Jost,sans-serif;cursor:pointer}
+.buy{flex:1;min-width:180px;height:50px;display:flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:4px;background:#121012;color:#f6f1ec;font:600 16px Jost,sans-serif;cursor:pointer}
 .buy:hover{background:var(--plum2)}
 .toast{margin:12px 0 0;font-size:14px;color:var(--plum2);min-height:1.4em}
 .perks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px;font-size:15px}
@@ -73,10 +73,8 @@ footer .logo{color:#f6f1ec;font-size:32px}
 <p class="price">$32.99</p>
 <p class="note">Ships anonymously. Your name never appears anywhere on the box.</p>
 <div class="poem">Roses are red<br>Violets are blue<br>Just so you know<br><b>Someone hates you</b></div>
-<label for="msg">Add your own note (optional)</label>
-<textarea id="msg" maxlength="140" placeholder="Leave blank to send the classic poem card only"></textarea>
-<div class="row"><div class="qty"><button type="button" id="minus">−</button><span id="q">1</span><button type="button" id="plus">+</button></div><button type="button" class="buy" id="buy">Send Ill Wishes</button></div>
-<p class="toast" id="toast"></p>
+<div class="row"><a class="buy" href="https://buy.stripe.com/test_28E6oHgtg94K9IB8Bm1ZS00">Send Ill Wishes</a></div>
+<p class="note" style="margin:12px 0 0">You'll choose quantity, enter the recipient's address and add an optional unsigned note at secure checkout.</p>
 <ul class="perks"><li>Your name never on the box or card</li><li>Handmade in South Carolina</li><li>Not for eating, not for forgiving</li></ul>
 </div></div></div></section>
 <section class="band inside"><div class="wrap"><h2>What's in the box</h2><div class="grid">
@@ -97,14 +95,5 @@ footer .logo{color:#f6f1ec;font-size:32px}
 </div></section>
 </main>
 <footer class="band"><div class="wrap"><span class="logo">Ill Wishes</span><span>© 2 Twisted Sisters LLC · South Carolina · <a href="terms.html">Terms &amp; Conditions</a></span></div></footer>
-<script>
-{
-const q=document.getElementById('q'),toast=document.getElementById('toast');let n=1;
-const set=v=>{n=Math.max(1,Math.min(10,v));q.textContent=n;};
-document.getElementById('minus').addEventListener('click',()=>set(n-1));
-document.getElementById('plus').addEventListener('click',()=>set(n+1));
-document.getElementById('buy').addEventListener('click',()=>{toast.textContent=n+(n>1?' bouquets':' bouquet')+' of dead roses added ($'+(n*32.99).toFixed(2)+'). Preview only.';});
-}
-</script>
 </body>
 </html>

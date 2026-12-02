@@ -81,15 +81,13 @@ footer .mark{font-size:32px;display:block;margin-bottom:6px}
    <fieldset>
     <legend>Choose the filling</legend>
     <div class="opts">
-     <label class="opt"><input type="radio" name="fill" value="Box of Rocks" checked><span><b>Box of Rocks</b><small>Smooth river stones</small></span></label>
-     <label class="opt"><input type="radio" name="fill" value="Box of Dirt"><span><b>Box of Dirt</b><small>Fine, dry soil</small></span></label>
+     <label class="opt"><input type="radio" name="fill" value="Box of Rocks" data-link="https://buy.stripe.com/test_eVq4gz90O2Gm6wp4l61ZS02" checked><span><b>Box of Rocks</b><small>Smooth river stones</small></span></label>
+     <label class="opt"><input type="radio" name="fill" value="Box of Dirt" data-link="https://buy.stripe.com/test_6oUdR92Cq2Gm3kd4l61ZS03"><span><b>Box of Dirt</b><small>Fine, dry soil</small></span></label>
     </div>
    </fieldset>
-   <label class="f" for="msg">Unsigned note (optional)</label>
-   <textarea id="msg" maxlength="140" placeholder="Add a line for the card. We'll never sign it."></textarea>
-   <div class="count"><span id="cnt">0</span>/140</div>
    <div class="price"><b>$14.99</b><span>+ shipping &amp; handling, calculated at checkout</span></div>
    <button class="btn" type="submit">Add to cart</button>
+   <p class="anon" style="margin-top:10px">You'll choose quantity, enter the recipient's address and add an optional unsigned note at secure checkout.</p>
    <p class="toast" id="toast" role="status"></p>
   </form>
   <p class="anon">Ships anonymously in plain packaging.</p>
@@ -128,12 +126,9 @@ footer .mark{font-size:32px;display:block;margin-bottom:6px}
 <footer class="band"><span class="mark">Ill Wishes</span>Handmade with a wicked sense of humor. Novelty items only. Not for consumption.<br>© 2 Twisted Sisters LLC · <a href="terms.html">Terms &amp; Conditions</a></footer>
 <script>
 {
- const msg=document.getElementById('msg'),cnt=document.getElementById('cnt'),toast=document.getElementById('toast');
- msg.addEventListener('input',()=>{cnt.textContent=msg.value.length});
  document.getElementById('buy').addEventListener('submit',e=>{
   e.preventDefault();
-  const fill=document.querySelector('input[name=fill]:checked').value;
-  toast.textContent=fill+' selected. Checkout connects once the store is live.';
+  location.href=document.querySelector('input[name=fill]:checked').dataset.link;
  });
 }
 </script>
